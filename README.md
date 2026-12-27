@@ -8,6 +8,10 @@ Full-stack engineer building production web apps end to end, from architecture t
 
 **Work GitHub** : https://github.com/pen-rubaut
 
+## Blog
+
+New posts go up on [my site](https://rubautreshed.vercel.app/writing). **[Subscribe by email](https://buttondown.com/rubaut)** or follow the [RSS feed](https://rubautreshed.vercel.app/feed.xml).
+
 ## Stack
 
 **Core** — TypeScript · React · Next.js · Node.js · Tailwind CSS
